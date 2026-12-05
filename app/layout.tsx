@@ -42,8 +42,9 @@ export default function RootLayout({
         <meta name="google-site-verification" content="p68PffHFYABmG12SuubVEc7E_JL9ZgCkYH21lc0C3qE" />
         <script
           defer
-          src="https://cloud.umami.is/script.js"
-          data-website-id="81d33919-dfe5-4bc6-8a53-02789487e8eb"
+          src="https://analytics.krewex.com/script.js"
+          data-website-id="03beefeb-cc0e-4017-ae39-6dc6ce1f9188"
+          data-domains="mahadmanpowers.ru"
         />
       </head>
       <body className="flex min-h-screen flex-col overflow-x-hidden">
